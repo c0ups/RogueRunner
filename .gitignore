@@ -1,0 +1,19 @@
+# Binary
+roguerunner
+
+# Runtime config and credentials
+.roguerunner.json
+.runner
+.credentials
+.credentials_rsaparams
+
+# Captured data
+intercepted.json
+captured_secrets.json
+grabbed_data.json
+
+# Work folder
+_work/
+
+# OS files
+.DS_Store
